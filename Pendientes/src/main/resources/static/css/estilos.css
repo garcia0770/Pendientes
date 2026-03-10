@@ -1,0 +1,97 @@
+/* --- CONFIGURACIÓN GENERAL --- */
+body {
+    background-color: #0d1117 !important;
+    color: #c9d1d9 !important;
+    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+}
+
+/* --- TARJETAS Y CONTENEDORES --- */
+.bg-dark-card {
+    background-color: #161b22 !important;
+    border: 1px solid #30363d !important;
+    border-radius: 12px !important;
+}
+
+.kanban-column {
+    background-color: rgba(22, 27, 34, 0.5);
+    border-radius: 12px;
+    padding: 15px;
+    min-height: 500px;
+}
+
+/* --- TEXTOS Y BOTONES --- */
+.text-white { color: #ffffff !important; }
+.text-muted { color: #8b949e !important; }
+.extra-small { font-size: 0.75rem; font-weight: bold; letter-spacing: 0.5px; }
+
+.btn-blue {
+    background-color: #238636 !important;
+    color: white !important;
+    border: none !important;
+}
+
+.btn-blue:hover { background-color: #2ea043 !important; }
+
+/* --- BARRAS DE PROGRESO --- */
+.mini-progress-track {
+    height: 6px;
+    margin-top: 10px;
+    background-color: #21262d;
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+.mini-progress-fill {
+    height: 100%;
+    background: linear-gradient(90deg, #38bdf8, #8b5cf6);
+    transition: width 0.4s ease;
+}
+
+/* --- BADGES DE PRIORIDAD --- */
+.badge-priority {
+    font-size: 0.65rem;
+    padding: 2px 8px;
+    border-radius: 4px;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.badge-priority-high {
+    background-color: rgba(255, 77, 77, 0.2);
+    color: #ff4d4d;
+    border: 1px solid #ff4d4d;
+}
+
+.badge-priority-medium {
+    background-color: rgba(241, 196, 15, 0.2);
+    color: #f1c40f;
+    border: 1px solid #f1c40f;
+}
+
+.badge-priority-low {
+    background-color: rgba(56, 189, 248, 0.2);
+    color: #38bdf8;
+    border: 1px solid #38bdf8;
+}
+
+/* --- BORDES DE MATERIAS --- */
+.border-materia-red { border-top: 4px solid #ff4d4d !important; }
+.border-materia-blue { border-top: 4px solid #38bdf8 !important; }
+.border-materia-purple { border-top: 4px solid #8b5cf6 !important; }
+
+/* --- ESTILOS DEL MODAL --- */
+.modal-content {
+    background-color: #161b22 !important;
+    border: 1px solid #30363d !important;
+}
+.form-control, .form-select {
+    background-color: #0d1117 !important;
+    border: 1px solid #30363d !important;
+    color: white !important;
+}
+.form-control:focus, .form-select:focus {
+    background-color: #0d1117 !important;
+    color: white !important;
+    border-color: #38bdf8 !important;
+    box-shadow: 0 0 0 0.25rem rgba(56, 189, 248, 0.25) !important;
+}
